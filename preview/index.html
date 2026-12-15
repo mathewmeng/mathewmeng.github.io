@@ -150,12 +150,16 @@
                 muted
                 playsinline
               ></video>
-              <img
+              <video
                 id="clock-view-flag"
-                src="assets/media/clock-flag.jpg"
-                alt="光柵動畫時鐘 台灣國旗版實拍"
+                src="assets/media/clock-flag-loop.mp4"
+                poster="assets/media/clock-flag.jpg"
+                autoplay
+                loop
+                muted
+                playsinline
                 style="display: none;"
-              />
+              ></video>
               <div class="media-switch" aria-label="切換光柵時鐘版本">
                 <button type="button" class="active" data-clock-view="cat">當機貓版</button>
                 <button type="button" data-clock-view="flag">國旗版</button>
@@ -352,7 +356,7 @@
           </article>
 
           <article class="course-card">
-            <div class="course-thumb"><img src="assets/media/clock-flag.jpg" alt="教具原型 可更換圖樣的光柵動畫教具" /></div>
+            <div class="course-thumb"><video src="assets/media/clock-flag-loop.mp4" poster="assets/media/clock-flag.jpg" autoplay loop muted playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
             <div class="course-body">
               <span class="course-term" style="color: var(--teal);">教具概念 / 原型（研發中）</span>
               <h3>可更換圖樣的光柵動畫教具</h3>

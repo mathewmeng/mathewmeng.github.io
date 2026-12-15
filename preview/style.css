@@ -290,7 +290,7 @@ video {
 
 .hero-media-frame {
   position: relative;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 4 / 3;
   border-radius: var(--radius-md);
   overflow: hidden;
   background: #1b1c1d;
@@ -427,7 +427,7 @@ video {
 
 .work-media {
   position: relative;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 4 / 3;
   background: #1c1d1e;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
