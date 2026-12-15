@@ -101,7 +101,7 @@
         "實際落地為觀點數位科技（WINWIN 打包勝利）10 月進階班課程與公開工作坊網站，展現跨媒介教具從原型到教學現場的完整轉換。",
       links: [
         { label: "作品操作 Reel ↗", url: "https://www.instagram.com/soulmeng.3d/reel/DeGYovHvSlN/" },
-        { label: "未來唱片機工作坊 ↗", url: "https://mathewmeng.github.io/future-record-player-workshop/" },
+        { label: "未來唱片機工作坊 ↗", url: "future-record-player/" },
         { label: "課程介紹頁 ↗", url: "https://member.biomedviews.com/lesson/detail/261" },
       ],
     },
