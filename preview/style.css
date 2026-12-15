@@ -658,6 +658,24 @@ video {
   object-fit: cover;
 }
 
+.course-thumb.full-poster {
+  background: #ece9e0;
+  padding: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.course-thumb.full-poster img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(36, 38, 40, 0.1);
+}
+
 .course-body {
   padding: 1rem 1.1rem 1.15rem;
   display: flex;
