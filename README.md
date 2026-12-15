@@ -1,6 +1,7 @@
-# 摩托幫重機停車場地圖
+# 魂牽夢印 Soulmeng (`soulmeng.com`)
 
-- [重機停車場地圖](https://mathewmeng.github.io/motorbang/motorparkingv3.html)
-- [商家地圖範例](https://mathewmeng.github.io/example/example_store.html)
+孟繁瑋（Mathew Meng）個人品牌與跨領域作品集主站，專注於 **3D 互動原型 × GIS 空間視覺化 × STEAM 課程與教具設計**。
 
-兩個頁面共用 `motorbang/parking-map.js`，直接讀取各自的 ArcGIS 公開停車圖層。搜尋使用停車場名稱，定位由瀏覽器在使用者同意後提供。透過 HTTPS 開啟頁面即可使用，無需設定 API 金鑰。
+- 正式網址：https://soulmeng.com/
+- GitHub Pages：https://mathewmeng.github.io/
+- 原摩托幫重機停車場地圖已獨立移轉至：[mathewmeng/motorbang](https://github.com/mathewmeng/motorbang)
