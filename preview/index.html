@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>孟繁瑋／魂牽夢印 Soulmeng — 3D 互動原型 × GIS 空間視覺化 × STEAM 課程與教具設計</title>
+  <meta
+    name="description"
+    content="孟繁瑋（魂牽夢印 Soulmeng）個人作品與合作主站。看一件作品從草圖長成成品——專注於 3D 互動原型、GIS 空間視覺化與 STEAM 課程教具設計。"
+  />
+  <meta property="og:title" content="孟繁瑋／魂牽夢印 Soulmeng" />
+  <meta
+    property="og:description"
+    content="看一件作品從草圖長成成品 · 3D 互動原型 × GIS 空間視覺化 × STEAM 課程與教具設計"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://soulmeng.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="魂牽夢印 Soulmeng 首頁">
+        <img class="brand-logo" src="assets/media/logo.png" alt="魂牽夢印 SOULMENG" />
+      </a>
+
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="#works">代表作品</a>
+        <a href="#steam">STEAM 課程與教具</a>
+        <a href="#about">關於與過往工藝</a>
+        <a href="#contact" class="nav-cta">合作聯絡</a>
+      </nav>
+
+      <button
+        id="menu-toggle"
+        class="menu-btn"
+        type="button"
+        aria-label="開啟選單"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="行動版導覽">
+        <a href="#works">代表作品</a>
+        <a href="#steam">STEAM 課程與教具</a>
+        <a href="#about">關於與過往工藝</a>
+        <a href="#contact">合作聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 首屏 Hero（真實樣品影片與實拍主視覺） -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">SOULMENG · 個人作品與合作主站</p>
+          <h1>孟繁瑋／魂牽夢印 Soulmeng</h1>
+          <p class="hero-tagline">看一件作品從草圖長成成品。</p>
+          <p class="hero-lead">
+            把腦中的想法做成手上可操作的實體物件，或一眼就能看懂的空間視覺與教學工具。
+            結合 3D 列印、機構與感應原型、GIS 圖層應用與 STEAM 實作課程，承接跨領域原型製作、空間視覺化與教具設計合作。
+          </p>
+
+          <ul class="domain-strip" aria-label="三個核心領域">
+            <li><span class="domain-index">01</span>3D 互動原型</li>
+            <li><span class="domain-index">02</span>GIS 空間視覺化</li>
+            <li><span class="domain-index">03</span>STEAM 課程與教具設計</li>
+          </ul>
+
+          <div class="hero-cta">
+            <a href="#works" class="btn btn-primary">瀏覽代表作品</a>
+            <a href="#contact" class="btn btn-secondary">合作聯絡</a>
+          </div>
+        </div>
+
+        <aside class="hero-showcase" aria-label="代表作品實拍預覽">
+          <div class="hero-media-frame">
+            <video
+              id="hero-slide-clock"
+              src="assets/media/clock-cat-loop.mp4"
+              poster="assets/media/clock-cat.jpg"
+              autoplay
+              loop
+              muted
+              playsinline
+            ></video>
+            <img
+              id="hero-slide-record"
+              src="assets/media/record-front.jpg"
+              alt="迷你唱片機與三張客製黑膠唱片實拍"
+              style="display: none;"
+            />
+          </div>
+          <div class="hero-showcase-bar">
+            <span id="hero-showcase-caption">光柵動畫時鐘 · 物理遮罩實拍</span>
+            <div class="showcase-tabs" role="tablist" aria-label="切換首屏作品實拍">
+              <button class="showcase-tab active" type="button" data-hero-slide="clock">光柵時鐘</button>
+              <button class="showcase-tab" type="button" data-hero-slide="record">迷你唱片機</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. 代表作品與三個領域入口（100% 真實樣品照／實拍影片／無假示意圖） -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SELECTED WORKS</p>
+            <h2 class="section-title">代表作品與三大領域入口</h2>
+            <p class="section-desc">
+              首頁優先呈現「光柵動畫時鐘」與「迷你唱片機」，並整合 Microduck 3D 模擬場、ESP32 圓屏商店與 GIS 重機停車場地圖。點擊任一案例皆可閱讀「問題 → 設計與製作 → 操作示範 → 結果」。
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="領域分類篩選">
+            <button class="filter-btn active" type="button" data-filter="all">全部作品</button>
+            <button class="filter-btn" type="button" data-filter="proto">3D 互動原型</button>
+            <button class="filter-btn" type="button" data-filter="gis">GIS 空間視覺化</button>
+            <button class="filter-btn" type="button" data-filter="steam">STEAM 課程與教具</button>
+          </div>
+        </div>
+
+        <div class="works-grid">
+          <!-- 優先 1：光柵動畫時鐘（真實影片 + 當機貓 / 台灣國旗實拍切換） -->
+          <article class="work-card" data-category="proto">
+            <div class="work-media">
+              <video
+                id="clock-view-cat"
+                src="assets/media/clock-cat-loop.mp4"
+                poster="assets/media/clock-cat.jpg"
+                autoplay
+                loop
+                muted
+                playsinline
+              ></video>
+              <img
+                id="clock-view-flag"
+                src="assets/media/clock-flag.jpg"
+                alt="光柵動畫時鐘 台灣國旗版實拍"
+                style="display: none;"
+              />
+              <div class="media-switch" aria-label="切換光柵時鐘版本">
+                <button type="button" class="active" data-clock-view="cat">當機貓版</button>
+                <button type="button" data-clock-view="flag">國旗版</button>
+              </div>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag proto">3D 互動原型</span>
+                <span class="status-label">當機貓 × 國旗版合併案例</span>
+              </div>
+              <h3 class="work-title">光柵動畫時鐘</h3>
+              <p class="work-desc">
+                不依賴電子螢幕，以 3D 列印鐘體結合放射狀物理光柵遮罩、可替換底板與防呆卡榫結構，讓同一座時鐘能快速切換當機貓與台灣國旗動態圖樣，並延伸為可更換圖樣的 STEAM 教具原型。
+              </p>
+              <div class="work-actions">
+                <button class="case-open-btn" type="button" data-case="barrier-clock">閱讀完整案例</button>
+                <div class="external-links">
+                  <a class="text-link" href="https://www.instagram.com/soulmeng.3d/reel/DX3a4gcO4ZF/" target="_blank" rel="noopener">當機貓 Reel ↗</a>
+                  <a class="text-link" href="https://www.instagram.com/soulmeng.3d/reel/DYE-yIjv-F2/" target="_blank" rel="noopener">國旗 Reel ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 優先 2：迷你唱片機（真實手持黑膠實拍） -->
+          <article class="work-card" data-category="proto">
+            <div class="work-media">
+              <img src="assets/media/record-front.jpg" alt="迷你唱片機與手持客製黑膠實拍" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag proto">3D 互動原型</span>
+                <span class="status-label">實體原型 × 10 月進階班</span>
+              </div>
+              <h3 class="work-title">迷你唱片機（未來唱片機工作坊）</h3>
+              <p class="work-desc">
+                完整呈現從 3D 列印唱片機外殼零件、三張客製迷你黑膠封面，到放上唱盤感應 NFC 播放 Suno AI 原創音樂的互動體驗，並已開發線上工作坊引導頁實際落地於教學現場。
+              </p>
+              <div class="work-actions">
+                <button class="case-open-btn" type="button" data-case="mini-record-player">閱讀完整案例</button>
+                <div class="external-links">
+                  <a class="text-link" href="https://www.instagram.com/soulmeng.3d/reel/DeGYovHvSlN/" target="_blank" rel="noopener">操作 Reel ↗</a>
+                  <a class="text-link" href="https://mathewmeng.github.io/future-record-player-workshop/" target="_blank" rel="noopener">工作坊網頁 ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Microduck（正式課程宣傳封面 + WebGL 2 模擬場） -->
+          <article class="work-card" data-category="steam">
+            <div class="work-media">
+              <img src="assets/media/microduck.jpg" alt="Microduck 週末玩 3D 課程主視覺" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag steam">STEAM 課程與教具</span>
+                <span class="status-label">11 月新手班 × WebGL 2 模擬場</span>
+              </div>
+              <h3 class="work-title">Microduck 3D 互動模擬場</h3>
+              <p class="work-desc">
+                搭配 11 月新手班「Microduck 可動公仔」課程打造的 Three.js 瀏覽器 3D 模擬場。支援鍵盤與手機觸控操控前進轉向、坐下站起與視角切換，讓學員與家長課前即可互動預覽。
+              </p>
+              <div class="work-actions">
+                <button class="case-open-btn" type="button" data-case="microduck">閱讀完整案例</button>
+                <div class="external-links">
+                  <a class="text-link" href="https://mathewmeng.github.io/microduck/" target="_blank" rel="noopener">開啟模擬場 ↗</a>
+                  <a class="text-link" href="https://member.biomedviews.com/lesson/detail/266" target="_blank" rel="noopener">課程頁 ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ESP32-S3 圓屏遊戲商店（真實 AMOLED 畫面） -->
+          <article class="work-card" data-category="proto">
+            <div class="work-media">
+              <img src="assets/media/amoled-sprout.jpg" alt="ESP32-S3 圓屏遊戲商店與苔芽換裝基地實機介面" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag proto">3D 互動原型</span>
+                <span class="status-label">ESP32-S3 AMOLED · Web Serial</span>
+              </div>
+              <h3 class="work-title">圓屏遊戲商店 &amp; 苔芽換裝基地</h3>
+              <p class="work-desc">
+                為 Waveshare ESP32-S3-Touch-AMOLED-1.75 圓屏開發的 Web Serial 瀏覽器商店與繁中韌體安裝器，接上 USB 即可於瀏覽器一鍵安裝遊戲包與苔芽寵物桌布。
+              </p>
+              <div class="work-actions">
+                <button class="case-open-btn" type="button" data-case="amoled-store">閱讀完整案例</button>
+                <div class="external-links">
+                  <a class="text-link" href="https://mathewmeng.github.io/mathew1/" target="_blank" rel="noopener">開啟圓屏商店 ↗</a>
+                  <a class="text-link" href="https://github.com/mathewmeng/mathew1" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- GIS 空間視覺化：純排版編輯風寬卡片（不塞假示意圖） -->
+          <article class="work-card gis-editorial" data-category="gis">
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="tag gis">GIS 空間視覺化</span>
+                <span class="status-label">ArcGIS Online 公開圖層 · 線上運作中</span>
+              </div>
+              <h3 class="work-title">摩托幫重機停車場地圖 &amp; 商家空間地圖範例</h3>
+              <p class="work-desc">
+                結合政大地政系 GIS 與都市計畫背景，將 ArcGIS 公開停車圖層轉譯為行動端免 API 金鑰的輕量級 Web GIS 工具。騎士可直接依停車場名稱搜尋並開啟瀏覽器定位導引；共用模組 `parking-map.js` 亦延伸出可複用的商家空間地圖模板。
+              </p>
+              <div class="work-actions">
+                <button class="case-open-btn" type="button" data-case="motorbang">閱讀完整案例</button>
+                <div class="external-links">
+                  <a class="text-link" href="https://mathewmeng.github.io/motorbang/motorbang/motorparkingv3.html" target="_blank" rel="noopener">開啟重機地圖 ↗</a>
+                  <a class="text-link" href="https://mathewmeng.github.io/motorbang/example/example_store.html" target="_blank" rel="noopener">商家地圖範例 ↗</a>
+                  <a class="text-link" href="https://github.com/mathewmeng/motorbang" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+            <div class="gis-aside">
+              <div>
+                <p class="eyebrow" style="color: var(--teal); margin-bottom: 0.65rem;">GIS 競賽與空間實績</p>
+                <ul class="gis-facts">
+                  <li><strong>第八屆 StoryMaps 競賽 冠軍</strong>地理空間敘事與互動地圖設計</li>
+                  <li><strong>2023 新北地政局愛連網 GIS 創意活用競賽 亞軍</strong>地政空間圖資創新應用企劃</li>
+                  <li><strong>2023 規劃實習聯展（永續國土）</strong>都市計畫、ArcGIS Pro 與空間治理</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STEAM 課程實績（真實 5 堂課程宣傳圖）與教具原型 -->
+    <section class="section" id="steam">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">STEAM EDUCATION &amp; TEACHING AIDS</p>
+            <h2 class="section-title">獨立規劃的 5 堂「週末玩 3D」課程</h2>
+            <p class="section-desc">
+              任職觀點數位科技（WINWIN 打包勝利）期間獨立設計之正式課程，橫跨 Suno AI、Hyper3D、NFC 硬體互動與 X-MAKER 3D 列印教具。
+            </p>
+          </div>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div class="course-thumb"><img src="assets/media/pikmin.jpg" alt="9月新手班 皮克敏燈泡瓶" /></div>
+            <div class="course-body">
+              <span class="course-term">09 月 · 新手班（正式課程）</span>
+              <h3>Pikmin 裝置藝術</h3>
+              <p>3D 基礎造型、X-MAKER 列印實作、丙烯馬克筆手繪上色與微型森林造景。</p>
+              <a class="text-link" href="https://member.biomedviews.com/lesson/detail/249" target="_blank" rel="noopener">查看課程頁 ↗</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumb"><img src="assets/media/record-front.jpg" alt="10月進階班 未來唱片機" /></div>
+            <div class="course-body">
+              <span class="course-term">10 月 · 進階班（正式課程）</span>
+              <h3>未來唱片機</h3>
+              <p>Suno AI 原創音樂生成、NFC 感應標籤寫入與 3D 列印唱片機外殼組裝。</p>
+              <a class="text-link" href="https://member.biomedviews.com/lesson/detail/261" target="_blank" rel="noopener">查看課程頁 ↗</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumb"><img src="assets/media/halloween.jpg" alt="10月新手班 萬聖節幽靈提燈" /></div>
+            <div class="course-body">
+              <span class="course-term">10 月 · 新手班（正式課程）</span>
+              <h3>萬聖節幽靈提燈</h3>
+              <p>節慶發光提燈結構設計、透光材質搭配與手提燈座組裝實作。</p>
+              <a class="text-link" href="https://member.biomedviews.com/lesson/detail/262" target="_blank" rel="noopener">查看課程頁 ↗</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumb"><img src="assets/media/microduck.jpg" alt="11月新手班 Microduck" /></div>
+            <div class="course-body">
+              <span class="course-term">11 月 · 新手班（正式課程）</span>
+              <h3>Microduck 可動公仔</h3>
+              <p>Hyper3D AI 圖片轉 3D 建模 × 關節可動組裝，搭配瀏覽器 WebGL 模擬場。</p>
+              <a class="text-link" href="https://member.biomedviews.com/lesson/detail/266" target="_blank" rel="noopener">查看課程頁 ↗</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumb"><img src="assets/media/xmas.jpg" alt="12月新手班 皮皮聖誕雪花瓶" /></div>
+            <div class="course-body">
+              <span class="course-term">12 月 · 新手班（正式課程）</span>
+              <h3>皮皮聖誕雪花瓶</h3>
+              <p>AI 建模與塗鴉建模入門、一鍵 3D 列印角色與聖誕雪景玻璃瓶構圖。</p>
+              <a class="text-link" href="https://member.biomedviews.com/lesson/detail/269" target="_blank" rel="noopener">查看課程頁 ↗</a>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumb"><img src="assets/media/clock-flag.jpg" alt="教具原型 可更換圖樣的光柵動畫教具" /></div>
+            <div class="course-body">
+              <span class="course-term" style="color: var(--teal);">教具概念 / 原型（研發中）</span>
+              <h3>可更換圖樣的光柵動畫教具</h3>
+              <p>由光柵時鐘延伸的光學與機構教具原型，讓學員自繪動態底板並體驗防呆卡榫組裝。</p>
+              <button class="case-open-btn" type="button" data-case="barrier-clock" style="align-self: flex-start;">查看原型說明</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 關於（第一人稱）與過往工藝（客製化公仔） -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-prose">
+          <p class="eyebrow">ABOUT MATHEW MENG</p>
+          <h2 class="section-title">關於孟繁瑋</h2>
+          <p style="margin-top: 0.9rem;">
+            你好，我是孟繁瑋（魂牽夢印 Soulmeng）。我畢業於國立政治大學地政學系，累積了都市計畫、GIS 與 ArcGIS Pro 空間分析訓練；同時熱愛動手製造，從 FDM 與光固化多機 3D 列印出發，一路延伸到軟硬體整合與 STEAM 課程研發。
+          </p>
+          <p>
+            目前擔任觀點數位科技有限公司（WINWIN 打包勝利）STEAM 課程規劃師。對我而言，無論是光柵動畫時鐘、NFC 迷你唱片機、Web GIS 停車場地圖，還是給學生動手做的教具，核心都是同一件事：<strong>把抽象的想法做成手上可操作的物件，或一眼就能看懂的視覺內容。</strong>
+          </p>
+
+          <ul class="awards-list" aria-label="學經歷與獲獎紀錄">
+            <li><strong>第八屆 StoryMaps 競賽 冠軍</strong><span>GIS 空間敘事</span></li>
+            <li><strong>2023 新北地政局愛連網 GIS 創意活用競賽 亞軍</strong><span>GIS 應用</span></li>
+            <li><strong>2023 規劃實習聯展（永續國土）</strong><span>都市與區域規劃</span></li>
+            <li><strong>國立政治大學 地政學系 畢業</strong><span>學歷背景</span></li>
+          </ul>
+        </div>
+
+        <aside class="archive-panel" id="archive">
+          <p class="eyebrow" style="margin-bottom: 0.25rem;">PAST CRAFT ARCHIVE · 過往作品</p>
+          <h3>客製化公仔時期（建模、多機列印與手工塗裝）</h3>
+          <p>
+            在品牌轉型為 3D 互動原型與教具設計之前，魂牽夢印累積了大量客製化公仔實戰經驗。這段經歷奠定了我對造型比例、支撐結構、材質表面處理與交付品質的嚴格要求。
+          </p>
+          <ul class="craft-steps" aria-label="工藝流程">
+            <li>3D 建模與拆件</li>
+            <li>FDM / 光固化列印</li>
+            <li>打磨與手工上色</li>
+            <li>保護包裝交付</li>
+          </ul>
+          <p style="font-size: 0.84rem; color: var(--ink-muted);">
+            ※ 目前已停止客製化公仔接案，相關紀錄保留作為工藝與製作流程展示。
+          </p>
+          <div class="archive-links">
+            <a class="text-link" href="https://www.instagram.com/soulmeng.3d/p/DVyKAYbj8JA/" target="_blank" rel="noopener">精選公仔案例 ↗</a>
+            <a class="text-link" href="https://www.instagram.com/stories/highlights/18113268758612428/" target="_blank" rel="noopener">創作過程精選 ↗</a>
+            <a class="text-link" href="https://www.instagram.com/stories/highlights/18105067726694390/" target="_blank" rel="noopener">作品回饋精選 ↗</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. 聯絡與合作入口 -->
+    <section class="section" id="contact" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">COLLABORATION &amp; CONTACT</p>
+            <h2 class="section-title">原型製作、空間視覺化與教具合作</h2>
+            <p class="section-desc">
+              若你有 3D 互動原型開發、GIS 空間資料視覺化，或 STEAM 課程與工作坊教具設計等合作想法，歡迎直接來信或透過品牌 Instagram 聯繫。
+            </p>
+            <p class="contact-note">
+              合作範圍聚焦於互動原型、GIS 視覺化與 STEAM 教具設計；目前已停止客製化公仔接案。
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <a class="contact-item" href="mailto:soulmeng.3d@gmail.com">
+              <div>
+                <span class="contact-label">EMAIL · 品牌合作信箱</span>
+                <span class="contact-val">soulmeng.3d@gmail.com</span>
+              </div>
+              <button id="copy-email-btn" class="copy-btn" type="button">複製信箱</button>
+            </a>
+
+            <a class="contact-item" href="https://www.instagram.com/soulmeng.3d/" target="_blank" rel="noopener">
+              <div>
+                <span class="contact-label">BRAND INSTAGRAM</span>
+                <span class="contact-val">@soulmeng.3d</span>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a class="contact-item" href="https://github.com/mathewmeng" target="_blank" rel="noopener">
+              <div>
+                <span class="contact-label">GITHUB · 開源與網頁作品</span>
+                <span class="contact-val">github.com/mathewmeng</span>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 孟繁瑋／魂牽夢印 Soulmeng（soulmeng.com）</span>
+      <div class="footer-links">
+        <a href="mailto:soulmeng.3d@gmail.com">soulmeng.3d@gmail.com</a>
+        <a href="https://www.instagram.com/soulmeng.3d/" target="_blank" rel="noopener">Instagram @soulmeng.3d</a>
+        <a href="https://github.com/mathewmeng" target="_blank" rel="noopener">GitHub</a>
+        <a href="#top">回到頂部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 案例詳情 Modal -->
+  <div id="case-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span id="modal-category" class="eyebrow" style="margin-bottom: 0;"></span>
+          <h3 id="modal-title" class="modal-title"></h3>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="關閉視窗">×</button>
+      </div>
+      <div class="case-flow">
+        <div class="case-block"><h4>01 · 問題 Problem</h4><p id="modal-problem"></p></div>
+        <div class="case-block"><h4>02 · 設計與製作 Design &amp; Fabrication</h4><p id="modal-design"></p></div>
+        <div class="case-block"><h4>03 · 操作示範 Interaction &amp; Demo</h4><p id="modal-demo"></p></div>
+        <div class="case-block"><h4>04 · 結果 Outcome</h4><p id="modal-result"></p></div>
+      </div>
+      <div id="modal-links" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
