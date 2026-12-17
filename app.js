@@ -111,13 +111,13 @@
       problem:
         "大型重機騎士在市區停車時，常難以快速確認合法停車格位置與周邊據點，傳統靜態清單在手機上查詢效率低。",
       design:
-        "運用 ArcGIS 公開停車圖層與共用模組 parking-map.js，打造免 API 金鑰、透過 HTTPS 即可開啟的輕量級行動端 Web GIS 地圖，並同步建立可複用的商家地圖範例。",
+        "以 Leaflet 整合雙北停車資料及國土測繪中心底圖，逐日核對停車場名單與座標，區分大型重機格、試辦格及待確認場站。",
       demo:
         "支援依停車場名稱即時搜尋，以及經使用者同意後的瀏覽器 GPS 定位導引，直接於手機瀏覽器操作即可找點位。",
       result:
         "已獨立部署於 GitHub Pages 穩定運作，驗證將 GIS 空間圖層轉譯為日常實用工具的敏捷開發流程。",
       links: [
-        { label: "開啟重機停車場地圖 ↗", url: "https://mathewmeng.github.io/motorbang/motorbang/motorparkingv3.html" },
+        { label: "開啟重機停車場地圖 ↗", url: "https://soulmeng.com/motorbang/motorbang/motorparkingv3.html" },
         { label: "商家地圖範例 ↗", url: "https://mathewmeng.github.io/motorbang/example/example_store.html" },
         { label: "GitHub Repo ↗", url: "https://github.com/mathewmeng/motorbang" },
       ],
