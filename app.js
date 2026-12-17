@@ -111,14 +111,14 @@
       problem:
         "大型重機騎士在市區停車時，常難以快速確認合法停車格位置與周邊據點，傳統靜態清單在手機上查詢效率低。",
       design:
-        "以 Leaflet 整合雙北停車資料及國土測繪中心底圖，每週核對停車場名單與座標，區分大型重機格、試辦格及待確認場站。",
+        "用 Leaflet 和國土測繪中心底圖呈現雙北、台中及高雄的場站，區分大型重機格、試辦場與待確認場站。每週核對官方資料，來源異常時保留上次的紀錄。",
       demo:
-        "支援依停車場名稱即時搜尋，以及經使用者同意後的瀏覽器 GPS 定位導引，直接於手機瀏覽器操作即可找點位。",
+        "輸入場名或地址搜尋，也可允許定位，按距離查看附近場站。點選場站即可查詢格種、收藏、分享或開啟導航。",
       result:
-        "已獨立部署於 GitHub Pages 穩定運作，驗證將 GIS 空間圖層轉譯為日常實用工具的敏捷開發流程。",
+        "騎士可以比對路邊規則與場內試辦條件。配不到可靠座標的試辦場只列地址，避免將錯誤位置送到導航。",
       links: [
         { label: "開啟重機停車場地圖 ↗", url: "https://soulmeng.com/motorbang/motorbang/motorparkingv3.html" },
-        { label: "商家地圖範例 ↗", url: "https://mathewmeng.github.io/motorbang/example/example_store.html" },
+        { label: "商家地圖範例 ↗", url: "https://soulmeng.com/motorbang/example/example_store.html" },
         { label: "GitHub Repo ↗", url: "https://github.com/mathewmeng/motorbang" },
       ],
     },
